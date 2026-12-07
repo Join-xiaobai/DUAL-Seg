@@ -1,0 +1,1755 @@
+{
+  "dualseg_v3_5fold": {
+    "gate4_pass_count": 5,
+    "per_fold": [
+      {
+        "fold": 0,
+        "stage2_best_epoch": 29,
+        "stage2_min_save_epoch": 0,
+        "gate4_verdict": "PASSED",
+        "dice_raw_mean": 0.8867352908525693,
+        "dice_mean": 0.8876389359879314,
+        "dice_pancreas": 0.819967290798587,
+        "dice_kidney": 0.8775022482080436,
+        "dice_liver": 0.9654472689571634,
+        "mr_dice_mean": 0.8668800516200919,
+        "curvas_cons_dice_mean": 0.8726871509829723,
+        "curvas_cons_dice_pancreas": 0.807664156750599,
+        "curvas_cons_dice_kidney": 0.8894159554740979,
+        "curvas_cons_dice_liver": 0.9209813407242202,
+        "curvas_cons_conf_mean": 0.9455512352995827,
+        "hd95_mean": 12.062853297559295,
+        "hd95_pancreas": 14.466427930354904,
+        "hd95_kidney": 17.94237152133306,
+        "hd95_liver": 3.77976044098993,
+        "nsd_mean": 0.8756360829880718,
+        "nsd_pancreas": 0.8160280904409023,
+        "nsd_kidney": 0.8848827340473844,
+        "nsd_liver": 0.9259974244759286,
+        "crps_ml_mean": 46.625258633429226,
+        "vol_err_ml_mean": 55.701905237268505,
+        "vol_err_pct_mean": 11.480852836987738,
+        "ged_sq": 0.31440947200011,
+        "ece": 0.001233184937085166,
+        "curvas_mr_ece": 0.001588237989984557,
+        "brier": 0.0031079125441869516,
+        "U_A_roc_auc": 0.8179565504898567,
+        "single_entropy_amb_auc": 0.7671724416413982,
+        "U_D_cross_amb_auc": 0.48590105532977157,
+        "U_A_pr_auc": 0.3629862894133548,
+        "U_D_voxel_roc_auc": 0.8437750284609253,
+        "single_entropy_shift_auc": 0.5224904407062769,
+        "U_A_cross_shift_auc": 0.5144932604121215,
+        "U_D_voxel_pr_auc": 0.8811298223647147,
+        "U_D_case_roc_auc": 0.9283950617283951,
+        "single_entropy_case_auc": 0.654320987654321,
+        "per_shift_ud_auc": {
+          "rician_noise": 0.9968815345635266,
+          "sinusoidal_bias": 0.5875766955712273,
+          "anisotropic_z_blur": 0.8181241296487118,
+          "severe_contrast_noise": 0.9001766620878351,
+          "localized_artifact": 0.9911919619917687
+        },
+        "U_A_raw_ece": 0.07073570331796276,
+        "U_A_cal_ece": 0.05875263788254385,
+        "U_D_raw_ece": 0.04092206174497594,
+        "U_D_cal_ece": 0.03112077859729207,
+        "spearman_rho": -0.06827705495010343,
+        "abs_spearman_rho": 0.06827705495010343,
+        "triage": {
+          "q1_routine_quality_pass_percent": 23.616164744135634,
+          "q2_boundary_focused_review_percent": 26.383835255864362,
+          "q3_domain_shift_escalation_percent": 26.383835255864362,
+          "q4_full_abstention_percent": 23.616164744135634,
+          "q1_disagreement_rate": 0.039228541769108886,
+          "q2_disagreement_rate": 0.1783059467918623,
+          "q3_disagreement_rate": 0.05134976525821596,
+          "q4_disagreement_rate": 0.18133639294104792,
+          "q1_shift_rate": 0.20346391301972355,
+          "q2_shift_rate": 0.19522691705790296,
+          "q3_shift_rate": 0.6717527386541471,
+          "q4_shift_rate": 0.7763754575752609
+        }
+      },
+      {
+        "fold": 1,
+        "stage2_best_epoch": 26,
+        "stage2_min_save_epoch": 0,
+        "gate4_verdict": "PASSED",
+        "dice_raw_mean": 0.933402225402709,
+        "dice_mean": 0.9360361820619006,
+        "dice_pancreas": 0.8826716816427864,
+        "dice_kidney": 0.9495620428807288,
+        "dice_liver": 0.9758748216621872,
+        "mr_dice_mean": 0.9281230174750666,
+        "curvas_cons_dice_mean": 0.9584637472135003,
+        "curvas_cons_dice_pancreas": 0.9196965219150949,
+        "curvas_cons_dice_kidney": 0.9695084452493613,
+        "curvas_cons_dice_liver": 0.9861862744760442,
+        "curvas_cons_conf_mean": 0.9749696812707414,
+        "hd95_mean": 2.9033089676374524,
+        "hd95_pancreas": 4.113971730495756,
+        "hd95_kidney": 2.1380711874576983,
+        "hd95_liver": 2.457883984958904,
+        "nsd_mean": 0.9410025245341627,
+        "nsd_pancreas": 0.9029945779134434,
+        "nsd_kidney": 0.9727334206050027,
+        "nsd_liver": 0.9472795750840421,
+        "crps_ml_mean": 13.297494323477807,
+        "vol_err_ml_mean": 16.593119767554022,
+        "vol_err_pct_mean": 4.120627471903324,
+        "ged_sq": 0.19339384134152787,
+        "ece": 0.0003860401856750227,
+        "curvas_mr_ece": 0.0004954082976533663,
+        "brier": 0.0012330565789145315,
+        "U_A_roc_auc": 0.9226770407181365,
+        "single_entropy_amb_auc": 0.8912241754061634,
+        "U_D_cross_amb_auc": 0.5136944265843054,
+        "U_A_pr_auc": 0.36459376247507336,
+        "U_D_voxel_roc_auc": 0.8736594216286002,
+        "single_entropy_shift_auc": 0.5141277931622594,
+        "U_A_cross_shift_auc": 0.5092736378789393,
+        "U_D_voxel_pr_auc": 0.8919641154432039,
+        "U_D_case_roc_auc": 0.9691358024691358,
+        "single_entropy_case_auc": 0.5382716049382716,
+        "per_shift_ud_auc": {
+          "rician_noise": 0.9956738414807135,
+          "sinusoidal_bias": 0.6337914049198988,
+          "anisotropic_z_blur": 0.9001555727919293,
+          "severe_contrast_noise": 0.9124328993665074,
+          "localized_artifact": 0.9876153408643451
+        },
+        "U_A_raw_ece": 0.012778129460460816,
+        "U_A_cal_ece": 0.007863569664121325,
+        "U_D_raw_ece": 0.04747211130363533,
+        "U_D_cal_ece": 0.0276841128439723,
+        "spearman_rho": -0.023537202824746847,
+        "abs_spearman_rho": 0.023537202824746847,
+        "triage": {
+          "q1_routine_quality_pass_percent": 23.22649896101394,
+          "q2_boundary_focused_review_percent": 26.77281296874785,
+          "q3_domain_shift_escalation_percent": 26.77281296874785,
+          "q4_full_abstention_percent": 23.227875101490362,
+          "q1_disagreement_rate": 0.00130347197535253,
+          "q2_disagreement_rate": 0.10979182729375482,
+          "q3_disagreement_rate": 0.0013364173734258546,
+          "q4_disagreement_rate": 0.11250666508679424,
+          "q1_shift_rate": 0.2253821542836829,
+          "q2_shift_rate": 0.15235158057054743,
+          "q3_shift_rate": 0.668260087381136,
+          "q4_shift_rate": 0.8107115350435452
+        }
+      },
+      {
+        "fold": 2,
+        "stage2_best_epoch": 26,
+        "stage2_min_save_epoch": 0,
+        "gate4_verdict": "PASSED",
+        "dice_raw_mean": 0.9201220907115361,
+        "dice_mean": 0.9109117360818514,
+        "dice_pancreas": 0.8302196264148268,
+        "dice_kidney": 0.9442526098400494,
+        "dice_liver": 0.9582629719906774,
+        "mr_dice_mean": 0.9050362420571145,
+        "curvas_cons_dice_mean": 0.9343073584782693,
+        "curvas_cons_dice_pancreas": 0.8708125193623547,
+        "curvas_cons_dice_kidney": 0.9634300553498544,
+        "curvas_cons_dice_liver": 0.9686795007225988,
+        "curvas_cons_conf_mean": 0.9676115246304057,
+        "hd95_mean": 9.373282170253372,
+        "hd95_pancreas": 20.832589817961896,
+        "hd95_kidney": 2.591681724841605,
+        "hd95_liver": 4.695574967956618,
+        "nsd_mean": 0.9071207033004866,
+        "nsd_pancreas": 0.8446226293653264,
+        "nsd_kidney": 0.9596734321645921,
+        "nsd_liver": 0.9170660483715408,
+        "crps_ml_mean": 60.796237173771814,
+        "vol_err_ml_mean": 64.84375168788583,
+        "vol_err_pct_mean": 4.870623993339796,
+        "ged_sq": 0.25593232217006,
+        "ece": 0.0010030962077253697,
+        "curvas_mr_ece": 0.0011159324435385135,
+        "brier": 0.002517910502825139,
+        "U_A_roc_auc": 0.9060732746874288,
+        "single_entropy_amb_auc": 0.8726667477086497,
+        "U_D_cross_amb_auc": 0.4760274130723587,
+        "U_A_pr_auc": 0.37687869567047166,
+        "U_D_voxel_roc_auc": 0.8689612687910951,
+        "single_entropy_shift_auc": 0.5611373218798178,
+        "U_A_cross_shift_auc": 0.5570098050479193,
+        "U_D_voxel_pr_auc": 0.8849318660956063,
+        "U_D_case_roc_auc": 0.9283950617283951,
+        "single_entropy_case_auc": 0.775925925925926,
+        "per_shift_ud_auc": {
+          "rician_noise": 0.9916440858272009,
+          "sinusoidal_bias": 0.63336847323183,
+          "anisotropic_z_blur": 0.8877806011673497,
+          "severe_contrast_noise": 0.898200974717864,
+          "localized_artifact": 0.9892541608311141
+        },
+        "U_A_raw_ece": 0.01653057341870875,
+        "U_A_cal_ece": 0.009297643522488972,
+        "U_D_raw_ece": 0.04416706669056464,
+        "U_D_cal_ece": 0.06384882591484166,
+        "spearman_rho": 0.1282925562743457,
+        "abs_spearman_rho": 0.1282925562743457,
+        "triage": {
+          "q1_routine_quality_pass_percent": 27.982690082020834,
+          "q2_boundary_focused_review_percent": 22.017309917979166,
+          "q3_domain_shift_escalation_percent": 22.017309917979166,
+          "q4_full_abstention_percent": 27.982690082020834,
+          "q1_disagreement_rate": 0.00247257687466283,
+          "q2_disagreement_rate": 0.1431836361558679,
+          "q3_disagreement_rate": 0.0066278139641183864,
+          "q4_disagreement_rate": 0.07525624887610143,
+          "q1_shift_rate": 0.17901456572558894,
+          "q2_shift_rate": 0.19140669637755686,
+          "q3_shift_rate": 0.6942063764141241,
+          "q4_shift_rate": 0.7460888329437152
+        }
+      },
+      {
+        "fold": 3,
+        "stage2_best_epoch": 30,
+        "stage2_min_save_epoch": 0,
+        "gate4_verdict": "PASSED",
+        "dice_raw_mean": 0.9104334051933711,
+        "dice_mean": 0.911172541144066,
+        "dice_pancreas": 0.8623898927693439,
+        "dice_kidney": 0.896001621940272,
+        "dice_liver": 0.975126108722582,
+        "mr_dice_mean": 0.9029393327702563,
+        "curvas_cons_dice_mean": 0.9328509526097566,
+        "curvas_cons_dice_pancreas": 0.8972822986569512,
+        "curvas_cons_dice_kidney": 0.916363347681476,
+        "curvas_cons_dice_liver": 0.9849072114908426,
+        "curvas_cons_conf_mean": 0.9643933861595408,
+        "hd95_mean": 10.59711191849641,
+        "hd95_pancreas": 9.20455934059104,
+        "hd95_kidney": 19.980843063864054,
+        "hd95_liver": 2.605933351034137,
+        "nsd_mean": 0.9074639235568258,
+        "nsd_pancreas": 0.8514810975907335,
+        "nsd_kidney": 0.9281397870544355,
+        "nsd_liver": 0.9427708860253079,
+        "crps_ml_mean": 37.6926522188793,
+        "vol_err_ml_mean": 41.52611318479941,
+        "vol_err_pct_mean": 6.713702806212066,
+        "ged_sq": 0.25262316362753107,
+        "ece": 0.0009638857758377003,
+        "curvas_mr_ece": 0.0010779271815672708,
+        "brier": 0.0023689855168211376,
+        "U_A_roc_auc": 0.9039915931171788,
+        "single_entropy_amb_auc": 0.8604610225096703,
+        "U_D_cross_amb_auc": 0.4651683452580869,
+        "U_A_pr_auc": 0.37530196776028657,
+        "U_D_voxel_roc_auc": 0.8718899619238696,
+        "single_entropy_shift_auc": 0.5587033328777882,
+        "U_A_cross_shift_auc": 0.5504328361587896,
+        "U_D_voxel_pr_auc": 0.8990583489223638,
+        "U_D_case_roc_auc": 0.9740740740740741,
+        "single_entropy_case_auc": 0.8327160493827162,
+        "per_shift_ud_auc": {
+          "rician_noise": 0.993093714699576,
+          "sinusoidal_bias": 0.6070864703036578,
+          "anisotropic_z_blur": 0.8928541291294693,
+          "severe_contrast_noise": 0.9285581723362415,
+          "localized_artifact": 0.9926219141495328
+        },
+        "U_A_raw_ece": 0.011929863955748113,
+        "U_A_cal_ece": 0.009262856619787176,
+        "U_D_raw_ece": 0.04007552620078597,
+        "U_D_cal_ece": 0.013625576426042786,
+        "spearman_rho": 0.03800737109377641,
+        "abs_spearman_rho": 0.03800737109377641,
+        "triage": {
+          "q1_routine_quality_pass_percent": 25.20956607495069,
+          "q2_boundary_focused_review_percent": 24.79043392504931,
+          "q3_domain_shift_escalation_percent": 24.79043392504931,
+          "q4_full_abstention_percent": 25.20956607495069,
+          "q1_disagreement_rate": 0.006900298831839174,
+          "q2_disagreement_rate": 0.11481297309243604,
+          "q3_disagreement_rate": 0.00784573733355434,
+          "q4_disagreement_rate": 0.08932355338223309,
+          "q1_shift_rate": 0.18462374354794892,
+          "q2_shift_rate": 0.17232996298138017,
+          "q3_shift_rate": 0.6768882258688326,
+          "q4_shift_rate": 0.8277098614506927
+        }
+      },
+      {
+        "fold": 4,
+        "stage2_best_epoch": 15,
+        "stage2_min_save_epoch": 15,
+        "gate4_verdict": "PASSED",
+        "dice_raw_mean": 0.936311946947563,
+        "dice_mean": 0.9374866788407916,
+        "dice_pancreas": 0.8865750005159486,
+        "dice_kidney": 0.9516569651703455,
+        "dice_liver": 0.9742280708360808,
+        "mr_dice_mean": 0.9313389620919769,
+        "curvas_cons_dice_mean": 0.9598187585059057,
+        "curvas_cons_dice_pancreas": 0.9240631189012944,
+        "curvas_cons_dice_kidney": 0.9712974317307468,
+        "curvas_cons_dice_liver": 0.9840957248856755,
+        "curvas_cons_conf_mean": 0.9797578685924725,
+        "hd95_mean": 3.715395455444854,
+        "hd95_pancreas": 5.957343763004315,
+        "hd95_kidney": 2.0920474583051325,
+        "hd95_liver": 3.096795145025113,
+        "nsd_mean": 0.9386135808887575,
+        "nsd_pancreas": 0.9021901711239235,
+        "nsd_kidney": 0.9741260774680759,
+        "nsd_liver": 0.9395244940742735,
+        "crps_ml_mean": 16.99533496085447,
+        "vol_err_ml_mean": 19.77909120611497,
+        "vol_err_pct_mean": 4.293610428493866,
+        "ged_sq": 0.18623877160091062,
+        "ece": 0.00044118147847689804,
+        "curvas_mr_ece": 0.0005496593133333721,
+        "brier": 0.0013951689082508285,
+        "U_A_roc_auc": 0.9098829160029392,
+        "single_entropy_amb_auc": 0.8870619959430143,
+        "U_D_cross_amb_auc": 0.38461304368576976,
+        "U_A_pr_auc": 0.3453303823088672,
+        "U_D_voxel_roc_auc": 0.76492141907458,
+        "single_entropy_shift_auc": 0.5172067677166576,
+        "U_A_cross_shift_auc": 0.5105811363303314,
+        "U_D_voxel_pr_auc": 0.8144210458900102,
+        "U_D_case_roc_auc": 0.924074074074074,
+        "single_entropy_case_auc": 0.6407407407407408,
+        "per_shift_ud_auc": {
+          "rician_noise": 0.9767980322623478,
+          "sinusoidal_bias": 0.5539787499576425,
+          "anisotropic_z_blur": 0.6119736891367712,
+          "severe_contrast_noise": 0.7990781896533568,
+          "localized_artifact": 0.9452567660254982
+        },
+        "U_A_raw_ece": 0.014906244202082973,
+        "U_A_cal_ece": 0.019645627293775954,
+        "U_D_raw_ece": 0.04936307073662451,
+        "U_D_cal_ece": 0.06009583191672836,
+        "spearman_rho": -0.08528439450679175,
+        "abs_spearman_rho": 0.08528439450679175,
+        "triage": {
+          "q1_routine_quality_pass_percent": 23.0495830912064,
+          "q2_boundary_focused_review_percent": 26.94974120572456,
+          "q3_domain_shift_escalation_percent": 26.94974120572456,
+          "q4_full_abstention_percent": 23.050934497344485,
+          "q1_disagreement_rate": 0.00398686679174484,
+          "q2_disagreement_rate": 0.1105706548992077,
+          "q3_disagreement_rate": 0.008875739644970414,
+          "q4_disagreement_rate": 0.06812452365597702,
+          "q1_shift_rate": 0.23563555347091933,
+          "q2_shift_rate": 0.30538561829304983,
+          "q3_shift_rate": 0.6318824591314813,
+          "q4_shift_rate": 0.6841179574368295
+        }
+      }
+    ],
+    "fold_mean_std": {
+      "dice_raw_mean": {
+        "mean": 0.9174009918215498,
+        "std": 0.020062406126921152,
+        "min": 0.8867352908525693,
+        "max": 0.936311946947563
+      },
+      "dice_mean": {
+        "mean": 0.9166492148233083,
+        "std": 0.020703642797790783,
+        "min": 0.8876389359879314,
+        "max": 0.9374866788407916
+      },
+      "dice_pancreas": {
+        "mean": 0.8563646984282987,
+        "std": 0.030204961337811677,
+        "min": 0.819967290798587,
+        "max": 0.8865750005159486
+      },
+      "dice_kidney": {
+        "mean": 0.9237950976078878,
+        "std": 0.034547916488312166,
+        "min": 0.8775022482080436,
+        "max": 0.9516569651703455
+      },
+      "dice_liver": {
+        "mean": 0.9697878484337382,
+        "std": 0.007696220634146434,
+        "min": 0.9582629719906774,
+        "max": 0.9758748216621872
+      },
+      "mr_dice_mean": {
+        "mean": 0.9068635212029011,
+        "std": 0.02582842151715734,
+        "min": 0.8668800516200919,
+        "max": 0.9313389620919769
+      },
+      "curvas_cons_dice_mean": {
+        "mean": 0.9316255935580807,
+        "std": 0.03534676230745612,
+        "min": 0.8726871509829723,
+        "max": 0.9598187585059057
+      },
+      "hd95_mean": {
+        "mean": 7.7303903618782766,
+        "std": 4.156570700456301,
+        "min": 2.9033089676374524,
+        "max": 12.062853297559295
+      },
+      "hd95_pancreas": {
+        "mean": 10.914978516481582,
+        "std": 6.795755592200844,
+        "min": 4.113971730495756,
+        "max": 20.832589817961896
+      },
+      "hd95_kidney": {
+        "mean": 8.94900299116031,
+        "std": 9.17066434080218,
+        "min": 2.0920474583051325,
+        "max": 19.980843063864054
+      },
+      "hd95_liver": {
+        "mean": 3.3271895779929404,
+        "std": 0.9228059540403873,
+        "min": 2.457883984958904,
+        "max": 4.695574967956618
+      },
+      "nsd_mean": {
+        "mean": 0.913967363053661,
+        "std": 0.02691093883713088,
+        "min": 0.8756360829880718,
+        "max": 0.9410025245341627
+      },
+      "nsd_pancreas": {
+        "mean": 0.8634633132868658,
+        "std": 0.03811540250008648,
+        "min": 0.8160280904409023,
+        "max": 0.9029945779134434
+      },
+      "nsd_kidney": {
+        "mean": 0.943911090267898,
+        "std": 0.03783254036799274,
+        "min": 0.8848827340473844,
+        "max": 0.9741260774680759
+      },
+      "nsd_liver": {
+        "mean": 0.9345276856062187,
+        "std": 0.012581765209388827,
+        "min": 0.9170660483715408,
+        "max": 0.9472795750840421
+      },
+      "crps_ml_mean": {
+        "mean": 35.081395462082526,
+        "std": 20.018594208238703,
+        "min": 13.297494323477807,
+        "max": 60.796237173771814
+      },
+      "vol_err_pct_mean": {
+        "mean": 6.295883507387359,
+        "std": 3.075332538934669,
+        "min": 4.120627471903324,
+        "max": 11.480852836987738
+      },
+      "ged_sq": {
+        "mean": 0.2405195141480279,
+        "std": 0.052466672522089884,
+        "min": 0.18623877160091062,
+        "max": 0.31440947200011
+      },
+      "ece": {
+        "mean": 0.0008054777169600314,
+        "std": 0.0003727328933634494,
+        "min": 0.0003860401856750227,
+        "max": 0.001233184937085166
+      },
+      "curvas_mr_ece": {
+        "mean": 0.0009654330452154161,
+        "std": 0.00045193529909765484,
+        "min": 0.0004954082976533663,
+        "max": 0.001588237989984557
+      },
+      "brier": {
+        "mean": 0.002124606810199718,
+        "std": 0.0007918712618032033,
+        "min": 0.0012330565789145315,
+        "max": 0.0031079125441869516
+      },
+      "U_A_roc_auc": {
+        "mean": 0.892116275003108,
+        "std": 0.04208651712213063,
+        "min": 0.8179565504898567,
+        "max": 0.9226770407181365
+      },
+      "single_entropy_amb_auc": {
+        "mean": 0.8557172766417793,
+        "std": 0.05097353918330558,
+        "min": 0.7671724416413982,
+        "max": 0.8912241754061634
+      },
+      "U_D_cross_amb_auc": {
+        "mean": 0.4650808567860585,
+        "std": 0.04845529777494287,
+        "min": 0.38461304368576976,
+        "max": 0.5136944265843054
+      },
+      "U_A_pr_auc": {
+        "mean": 0.3650182195256107,
+        "std": 0.012632757123633468,
+        "min": 0.3453303823088672,
+        "max": 0.37687869567047166
+      },
+      "U_D_voxel_roc_auc": {
+        "mean": 0.844641419975814,
+        "std": 0.04618444457434776,
+        "min": 0.76492141907458,
+        "max": 0.8736594216286002
+      },
+      "single_entropy_shift_auc": {
+        "mean": 0.5347331312685599,
+        "std": 0.023202309675196715,
+        "min": 0.5141277931622594,
+        "max": 0.5611373218798178
+      },
+      "U_A_cross_shift_auc": {
+        "mean": 0.5283581351656202,
+        "std": 0.023348903010567072,
+        "min": 0.5092736378789393,
+        "max": 0.5570098050479193
+      },
+      "U_D_voxel_pr_auc": {
+        "mean": 0.8743010397431797,
+        "std": 0.034169317398295145,
+        "min": 0.8144210458900102,
+        "max": 0.8990583489223638
+      },
+      "U_D_case_roc_auc": {
+        "mean": 0.9448148148148148,
+        "std": 0.024581545934881634,
+        "min": 0.924074074074074,
+        "max": 0.9740740740740741
+      },
+      "single_entropy_case_auc": {
+        "mean": 0.6883950617283952,
+        "std": 0.11668250594680124,
+        "min": 0.5382716049382716,
+        "max": 0.8327160493827162
+      },
+      "U_A_raw_ece": {
+        "mean": 0.025376102870992685,
+        "std": 0.025420783620716925,
+        "min": 0.011929863955748113,
+        "max": 0.07073570331796276
+      },
+      "U_A_cal_ece": {
+        "mean": 0.020964466996543456,
+        "std": 0.02164694645538943,
+        "min": 0.007863569664121325,
+        "max": 0.05875263788254385
+      },
+      "U_D_raw_ece": {
+        "mean": 0.04439996733531728,
+        "std": 0.004028688529342414,
+        "min": 0.04007552620078597,
+        "max": 0.04936307073662451
+      },
+      "U_D_cal_ece": {
+        "mean": 0.03927502513977543,
+        "std": 0.02177218915967603,
+        "min": 0.013625576426042786,
+        "max": 0.06384882591484166
+      },
+      "abs_spearman_rho": {
+        "mean": 0.06867971592995283,
+        "std": 0.041255931233078205,
+        "min": 0.023537202824746847,
+        "max": 0.1282925562743457
+      }
+    },
+    "per_shift_5fold": {
+      "rician_noise": {
+        "mean": 0.990818241766673,
+        "std": 0.008105036060210017
+      },
+      "sinusoidal_bias": {
+        "mean": 0.6031603587968514,
+        "std": 0.033644786830263604
+      },
+      "anisotropic_z_blur": {
+        "mean": 0.8221776243748462,
+        "std": 0.12204671701522014
+      },
+      "severe_contrast_noise": {
+        "mean": 0.887689379632361,
+        "std": 0.050992324985644634
+      },
+      "localized_artifact": {
+        "mean": 0.9811880287724517,
+        "std": 0.02017573347103997
+      }
+    },
+    "triage_5fold": {
+      "q1_routine_quality_pass_percent": {
+        "mean": 24.6169005906655,
+        "std": 2.0658511772849995
+      },
+      "q2_boundary_focused_review_percent": {
+        "mean": 25.38282665467305,
+        "std": 2.0656072614578087
+      },
+      "q3_domain_shift_escalation_percent": {
+        "mean": 25.38282665467305,
+        "std": 2.0656072614578087
+      },
+      "q4_full_abstention_percent": {
+        "mean": 24.617446099988403,
+        "std": 2.065363384371988
+      },
+      "q1_disagreement_rate": {
+        "mean": 0.010778351248541653,
+        "std": 0.016041634249052285
+      },
+      "q2_disagreement_rate": {
+        "mean": 0.13133300764662575,
+        "std": 0.029643311607683572
+      },
+      "q3_disagreement_rate": {
+        "mean": 0.015207094714856992,
+        "std": 0.020411810439253737
+      },
+      "q4_disagreement_rate": {
+        "mean": 0.10530947678843075,
+        "std": 0.04575302857090772
+      },
+      "q1_shift_rate": {
+        "mean": 0.2056239860095727,
+        "std": 0.024722544072430956
+      },
+      "q2_shift_rate": {
+        "mean": 0.20334015505608746,
+        "std": 0.05954614885672986
+      },
+      "q3_shift_rate": {
+        "mean": 0.6685979774899442,
+        "std": 0.02281783452533903
+      },
+      "q4_shift_rate": {
+        "mean": 0.7690007288900087,
+        "std": 0.056945105330953136
+      }
+    },
+    "pooled_90_cases": {
+      "dice_mean": {
+        "n": 90,
+        "mean": 0.9166492148233082,
+        "std": 0.07448481449491523,
+        "median": 0.9431971506267773,
+        "q25": 0.921323311424495,
+        "q75": 0.949991905375285,
+        "iqr": 0.028668593950790022
+      },
+      "dice_pancreas": {
+        "n": 90,
+        "mean": 0.8563646984282984,
+        "std": 0.12720140934311674,
+        "median": 0.9006374440476248,
+        "q25": 0.8649680046446967,
+        "q75": 0.9170048501586118,
+        "iqr": 0.052036845513915075
+      },
+      "dice_kidney": {
+        "n": 90,
+        "mean": 0.9237950976078878,
+        "std": 0.11766616650764458,
+        "median": 0.9526019038615703,
+        "q25": 0.9430168479294553,
+        "q75": 0.959329648895073,
+        "iqr": 0.016312800965617713
+      },
+      "dice_liver": {
+        "n": 90,
+        "mean": 0.969787848433738,
+        "std": 0.04156777629010553,
+        "median": 0.9767276531724967,
+        "q25": 0.9731101117899994,
+        "q75": 0.9799700115950488,
+        "iqr": 0.006859899805049419
+      },
+      "curvas_cons_dice_mean": {
+        "n": 90,
+        "mean": 0.9316255935580808,
+        "std": 0.10261404898994926,
+        "median": 0.9655223840099163,
+        "q25": 0.9443089183375879,
+        "q75": 0.9745651782631579,
+        "iqr": 0.030256259925570017
+      },
+      "hd95_mean": {
+        "n": 90,
+        "mean": 7.730390361878276,
+        "std": 14.144021277370896,
+        "median": 2.5522847498307932,
+        "q25": 2.2761423749153966,
+        "q75": 3.727509696998625,
+        "iqr": 1.4513673220832284
+      },
+      "nsd_mean": {
+        "n": 90,
+        "mean": 0.9139673630536611,
+        "std": 0.09076390882969831,
+        "median": 0.9446818634453853,
+        "q25": 0.9071279554884438,
+        "q75": 0.9630650853752567,
+        "iqr": 0.055937129886812875
+      },
+      "crps_ml_mean": {
+        "n": 90,
+        "mean": 35.08139546208252,
+        "std": 100.71134350764083,
+        "median": 11.600545309453224,
+        "q25": 6.803608207203392,
+        "q75": 19.734692803582906,
+        "iqr": 12.931084596379513
+      },
+      "ged_sq": {
+        "n": 90,
+        "mean": 0.24051951414802789,
+        "std": 0.1753316276940092,
+        "median": 0.17546340960589407,
+        "q25": 0.15346179376681898,
+        "q75": 0.24378669532832278,
+        "iqr": 0.0903249015615038
+      },
+      "ece": {
+        "n": 90,
+        "mean": 0.0008054777169600315,
+        "std": 0.0015250793303084925,
+        "median": 0.00041481141093390107,
+        "q25": 0.0002899625278313287,
+        "q75": 0.0005695974123660061,
+        "iqr": 0.00027963488453467734
+      },
+      "curvas_mr_ece": {
+        "n": 90,
+        "mean": 0.0009654330452154161,
+        "std": 0.0015773373475555874,
+        "median": 0.0005153896735354271,
+        "q25": 0.0004115565118804202,
+        "q75": 0.0007239968451697758,
+        "iqr": 0.0003124403332893556
+      }
+    }
+  },
+  "fold0_comparison": [
+    {
+      "label": "DUAL-Seg v3 (Ours)",
+      "key": "dualseg_v3_fold0",
+      "dice_mean": 0.8876389359879314,
+      "dice_median": 0.9386882578598208,
+      "dice_pancreas": 0.819967290798587,
+      "dice_kidney": 0.8775022482080436,
+      "dice_liver": 0.9654472689571634,
+      "curvas_cons_dice_mean": 0.8726871509829723,
+      "hd95_mean": 12.062853297559295,
+      "hd95_median": 2.8973768099674877,
+      "nsd_mean": 0.8756360829880718,
+      "crps_ml_mean": 46.625258633429226,
+      "ged_sq": 0.31440947200011,
+      "ece": 0.001233184937085166,
+      "curvas_mr_ece": 0.001588237989984557,
+      "U_A_roc_auc": 0.8179565504898567,
+      "U_D_cross_amb_auc": 0.48590105532977157,
+      "U_D_voxel_roc_auc": 0.8437750284609253,
+      "U_D_voxel_pr_auc": 0.8811298223647147,
+      "U_A_cross_shift_auc": 0.5144932604121215,
+      "U_D_case_roc_auc": 0.9283950617283951,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.9968815345635266,
+        "sinusoidal_bias": 0.5875766955712273,
+        "anisotropic_z_blur": 0.8181241296487118,
+        "severe_contrast_noise": 0.9001766620878351,
+        "localized_artifact": 0.9911919619917687
+      },
+      "U_A_cal_ece": 0.05875263788254385,
+      "U_D_cal_ece": 0.03112077859729207,
+      "spearman_rho": -0.06827705495010343,
+      "abs_spearman_rho": 0.06827705495010343,
+      "gate4_verdict": "PASSED"
+    },
+    {
+      "label": "CLS 3D SwinUNETR",
+      "key": "cls_swinunetr_ext",
+      "dice_mean": 0.8877855600864851,
+      "dice_median": 0.9285197249785103,
+      "dice_pancreas": 0.8071778346914135,
+      "dice_kidney": 0.9036143520924786,
+      "dice_liver": 0.9525644934755635,
+      "curvas_cons_dice_mean": 0.869788299619695,
+      "hd95_mean": 10.959995643529432,
+      "hd95_median": 3.5522847498307937,
+      "nsd_mean": 0.8631366098523302,
+      "crps_ml_mean": 65.136425736161,
+      "ged_sq": 0.32554486152309897,
+      "ece": 0.0010874188390272818,
+      "curvas_mr_ece": 0.0014410961386974066,
+      "U_A_roc_auc": 0.756311455454954,
+      "U_D_cross_amb_auc": 0.6695390397176513,
+      "U_D_voxel_roc_auc": 0.5479494752742339,
+      "U_D_voxel_pr_auc": 0.7905225424009072,
+      "U_A_cross_shift_auc": 0.5799736531769428,
+      "U_D_case_roc_auc": 0.6135802469135803,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.6018113222784256,
+        "sinusoidal_bias": 0.5171975877533912,
+        "anisotropic_z_blur": 0.5105372923287228,
+        "severe_contrast_noise": 0.5770429068787152,
+        "localized_artifact": 0.692421264108182
+      },
+      "U_A_cal_ece": 0.0675694788235382,
+      "U_D_cal_ece": 0.007635290020286986,
+      "spearman_rho": 0.641857239128838,
+      "abs_spearman_rho": 0.641857239128838,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "Deep Ensemble (M=3)",
+      "key": "deep_ensemble_m3",
+      "dice_mean": 0.8823937724085743,
+      "dice_median": 0.9308953629877286,
+      "dice_pancreas": 0.8162891585637948,
+      "dice_kidney": 0.8706526956990813,
+      "dice_liver": 0.9602394629628469,
+      "curvas_cons_dice_mean": 0.8670057671903165,
+      "hd95_mean": 12.350403268076526,
+      "hd95_median": 3.192163740847158,
+      "nsd_mean": 0.8695959544821723,
+      "crps_ml_mean": 50.09053535932327,
+      "ged_sq": 0.32858284006481947,
+      "ece": 0.0008750215398067354,
+      "curvas_mr_ece": 0.0012189915915053464,
+      "U_A_roc_auc": 0.7892096081287723,
+      "U_D_cross_amb_auc": 0.7795765385637283,
+      "U_D_voxel_roc_auc": 0.5864887161338418,
+      "U_D_voxel_pr_auc": 0.5310904977013204,
+      "U_A_cross_shift_auc": 0.5528895044014921,
+      "U_D_case_roc_auc": 0.8703703703703703,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.6019172552509926,
+        "sinusoidal_bias": 0.5469147415570111,
+        "anisotropic_z_blur": 0.5608071925633685,
+        "severe_contrast_noise": 0.5575536992428591,
+        "localized_artifact": 0.7352982469716655
+      },
+      "U_A_cal_ece": 0.059880430181677144,
+      "U_D_cal_ece": 0.02622848179141061,
+      "spearman_rho": 0.9046587253579582,
+      "abs_spearman_rho": 0.9046587253579582,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "MC Dropout (T=8)",
+      "key": "mc_dropout",
+      "dice_mean": 0.8617382338648673,
+      "dice_median": 0.9279096236784352,
+      "dice_pancreas": 0.7972202475665225,
+      "dice_kidney": 0.834989233436008,
+      "dice_liver": 0.9530052205920713,
+      "curvas_cons_dice_mean": 0.8472374114871868,
+      "hd95_mean": 14.83893849014167,
+      "hd95_median": 3.5500938466242946,
+      "nsd_mean": 0.841835216649476,
+      "crps_ml_mean": 57.33460963280522,
+      "ged_sq": 0.3723787720927041,
+      "ece": 0.000996598847734061,
+      "curvas_mr_ece": 0.0013047803442177918,
+      "U_A_roc_auc": 0.7840710161123019,
+      "U_D_cross_amb_auc": 0.7727795392534595,
+      "U_D_voxel_roc_auc": 0.5715847417915787,
+      "U_D_voxel_pr_auc": 0.5139365596703231,
+      "U_A_cross_shift_auc": 0.5402339884184069,
+      "U_D_case_roc_auc": 0.8450617283950617,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5914030196678786,
+        "sinusoidal_bias": 0.5468559931046295,
+        "anisotropic_z_blur": 0.5510823473230969,
+        "severe_contrast_noise": 0.5365702893069947,
+        "localized_artifact": 0.6884677755838688
+      },
+      "U_A_cal_ece": 0.05685978114260397,
+      "U_D_cal_ece": 0.022325095220065032,
+      "spearman_rho": 0.9269045430852934,
+      "abs_spearman_rho": 0.9269045430852934,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "Evidential 3D UNet",
+      "key": "evidential",
+      "dice_mean": 0.8750159597546284,
+      "dice_median": 0.9313627641173672,
+      "dice_pancreas": 0.8170807676474129,
+      "dice_kidney": 0.8513285713245078,
+      "dice_liver": 0.9566385402919642,
+      "curvas_cons_dice_mean": 0.8569659317728148,
+      "hd95_mean": 12.909827243222349,
+      "hd95_median": 3.0808802290397614,
+      "nsd_mean": 0.8601262236375067,
+      "crps_ml_mean": 1183.6472481520516,
+      "ged_sq": 0.340045161567941,
+      "ece": 0.02269523224752115,
+      "curvas_mr_ece": 0.02300015207489176,
+      "U_A_roc_auc": 0.7171350792225579,
+      "U_D_cross_amb_auc": 0.7184873010119546,
+      "U_D_voxel_roc_auc": 0.5123807403704331,
+      "U_D_voxel_pr_auc": 0.4655238818338874,
+      "U_A_cross_shift_auc": 0.513079312959487,
+      "U_D_case_roc_auc": 0.7734567901234568,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5327719257962474,
+        "sinusoidal_bias": 0.500103967922893,
+        "anisotropic_z_blur": 0.5061637919191718,
+        "severe_contrast_noise": 0.5116706685797562,
+        "localized_artifact": 0.5314358707187392
+      },
+      "U_A_cal_ece": 0.07366979858381391,
+      "U_D_cal_ece": 0.011894975286551776,
+      "spearman_rho": 0.9957056536827967,
+      "abs_spearman_rho": 0.9957056536827967,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "DEviS",
+      "key": "devis_ext",
+      "dice_mean": 0.8258455270664108,
+      "dice_median": 0.8949841152932009,
+      "dice_pancreas": 0.7194937747684798,
+      "dice_kidney": 0.8134963286226407,
+      "dice_liver": 0.9445464778081123,
+      "curvas_cons_dice_mean": 0.8096857459495341,
+      "hd95_mean": 20.238842370314675,
+      "hd95_median": 9.769490072375769,
+      "nsd_mean": 0.7810775724009571,
+      "crps_ml_mean": 311.92807688083127,
+      "ged_sq": 0.4631252732652649,
+      "ece": 0.006094615619161865,
+      "curvas_mr_ece": 0.006298450181485074,
+      "U_A_roc_auc": 0.7699421345506292,
+      "U_D_cross_amb_auc": 0.7701501191843968,
+      "U_D_voxel_roc_auc": 0.5561303042648649,
+      "U_D_voxel_pr_auc": 0.7764115253973881,
+      "U_A_cross_shift_auc": 0.558641432182492,
+      "U_D_case_roc_auc": 0.7271604938271605,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5246611191891479,
+        "sinusoidal_bias": 0.5062235695492303,
+        "anisotropic_z_blur": 0.5017218654930651,
+        "severe_contrast_noise": 0.4953470184375476,
+        "localized_artifact": 0.6579044642214854
+      },
+      "U_A_cal_ece": 0.0695526761506816,
+      "U_D_cal_ece": 0.011849819585356776,
+      "spearman_rho": 0.9969644504816508,
+      "abs_spearman_rho": 0.9969644504816508,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "CURVAS ABNN",
+      "key": "curvas_abnn_ext",
+      "dice_mean": 0.8737733291994111,
+      "dice_median": 0.9293957338466736,
+      "dice_pancreas": 0.8009259684349194,
+      "dice_kidney": 0.8642764436162617,
+      "dice_liver": 0.9561175755470523,
+      "curvas_cons_dice_mean": 0.8581941237228722,
+      "hd95_mean": 18.380132920053452,
+      "hd95_median": 3.438874930118467,
+      "nsd_mean": 0.8583338645468044,
+      "crps_ml_mean": 56.00879416299578,
+      "ged_sq": 0.35121173625722224,
+      "ece": 0.0010908588737532881,
+      "curvas_mr_ece": 0.0014429523937647154,
+      "U_A_roc_auc": 0.7884172473384697,
+      "U_D_cross_amb_auc": 0.7766954127996791,
+      "U_D_voxel_roc_auc": 0.5887000743474803,
+      "U_D_voxel_pr_auc": 0.79761049837081,
+      "U_A_cross_shift_auc": 0.5744284486060419,
+      "U_D_case_roc_auc": 0.8574074074074074,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5808490582609358,
+        "sinusoidal_bias": 0.5287341786979881,
+        "anisotropic_z_blur": 0.5354038979385765,
+        "severe_contrast_noise": 0.5619826455142127,
+        "localized_artifact": 0.7732076875183127
+      },
+      "U_A_cal_ece": 0.0654656019532581,
+      "U_D_cal_ece": 0.03046718678567528,
+      "spearman_rho": 0.9484526900895154,
+      "abs_spearman_rho": 0.9484526900895154,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "LiverCT-OOD",
+      "key": "liver_ct_ood_ext",
+      "dice_mean": 0.8738432162612241,
+      "dice_median": 0.9284267810162932,
+      "dice_pancreas": 0.7977054830291601,
+      "dice_kidney": 0.8665800066166504,
+      "dice_liver": 0.9572441591378618,
+      "curvas_cons_dice_mean": 0.8584088083500452,
+      "hd95_mean": 18.440869339738722,
+      "hd95_median": 3.589276311877456,
+      "nsd_mean": 0.8581655451837172,
+      "crps_ml_mean": 54.52042697590415,
+      "ged_sq": 0.3519569274152039,
+      "ece": 0.0012292455672487492,
+      "curvas_mr_ece": 0.001581117869786722,
+      "U_A_roc_auc": 0.7881030359786918,
+      "U_D_cross_amb_auc": 0.665626820480074,
+      "U_D_voxel_roc_auc": 0.5371568403756104,
+      "U_D_voxel_pr_auc": 0.7798663271161251,
+      "U_A_cross_shift_auc": 0.5705858092579179,
+      "U_D_case_roc_auc": 0.619753086419753,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5764427175068586,
+        "sinusoidal_bias": 0.5212144097460372,
+        "anisotropic_z_blur": 0.51601509295458,
+        "severe_contrast_noise": 0.5316623203113092,
+        "localized_artifact": 0.6018617331703762
+      },
+      "U_A_cal_ece": 0.06679947476607519,
+      "U_D_cal_ece": 0.00827148072058523,
+      "spearman_rho": 0.5196981340375295,
+      "abs_spearman_rho": 0.5196981340375295,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "SegWithU",
+      "key": "segwithu_ext",
+      "dice_mean": 0.8738432162612241,
+      "dice_median": 0.9284267810162932,
+      "dice_pancreas": 0.7977054830291601,
+      "dice_kidney": 0.8665800066166504,
+      "dice_liver": 0.9572441591378618,
+      "curvas_cons_dice_mean": 0.8584088083500452,
+      "hd95_mean": 18.440869339738722,
+      "hd95_median": 3.589276311877456,
+      "nsd_mean": 0.8581655451837172,
+      "crps_ml_mean": 54.52042697590415,
+      "ged_sq": 0.3519569274152039,
+      "ece": 0.0012292455672487492,
+      "curvas_mr_ece": 0.001581117869786722,
+      "U_A_roc_auc": 0.5226664582667739,
+      "U_D_cross_amb_auc": 0.7251865194919981,
+      "U_D_voxel_roc_auc": 0.5520689390953517,
+      "U_D_voxel_pr_auc": 0.7817002807278628,
+      "U_A_cross_shift_auc": 0.518118230853666,
+      "U_D_case_roc_auc": 0.8135802469135802,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5861123754286695,
+        "sinusoidal_bias": 0.5453243880220241,
+        "anisotropic_z_blur": 0.520285065367322,
+        "severe_contrast_noise": 0.5457048061175888,
+        "localized_artifact": 0.6389614183273644
+      },
+      "U_A_cal_ece": 0.062194072117990544,
+      "U_D_cal_ece": 0.009517799081517217,
+      "spearman_rho": 0.07264264423284172,
+      "abs_spearman_rho": 0.07264264423284172,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "B-spline KAN",
+      "key": "bspline_kan_ext",
+      "dice_mean": 0.8703722151520473,
+      "dice_median": 0.9303690513567715,
+      "dice_pancreas": 0.8009352586231642,
+      "dice_kidney": 0.8504485620823284,
+      "dice_liver": 0.9597328247506489,
+      "curvas_cons_dice_mean": 0.8544626231627691,
+      "hd95_mean": 19.978449120166154,
+      "hd95_median": 3.6310386709656246,
+      "nsd_mean": 0.8549233127219815,
+      "crps_ml_mean": 50.916676895433426,
+      "ged_sq": 0.3540346831399174,
+      "ece": 0.001211061638717093,
+      "curvas_mr_ece": 0.0015641911395695316,
+      "U_A_roc_auc": 0.7836594203490477,
+      "U_D_cross_amb_auc": 0.7442830097036661,
+      "U_D_voxel_roc_auc": 0.579204790640703,
+      "U_D_voxel_pr_auc": 0.7916089005451001,
+      "U_A_cross_shift_auc": 0.5656410175121238,
+      "U_D_case_roc_auc": 0.7450617283950617,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5290771442615454,
+        "sinusoidal_bias": 0.5044494140327312,
+        "anisotropic_z_blur": 0.5070229218726185,
+        "severe_contrast_noise": 0.5239789032445511,
+        "localized_artifact": 0.7438179881134357
+      },
+      "U_A_cal_ece": 0.0670879067782264,
+      "U_D_cal_ece": 0.013936370563199806,
+      "spearman_rho": 0.7941231638342798,
+      "abs_spearman_rho": 0.7941231638342798,
+      "gate4_verdict": "FAILED"
+    },
+    {
+      "label": "Style-Aware ProbUNet",
+      "key": "style_aware_probunet_ext",
+      "dice_mean": 0.7764450948229101,
+      "dice_median": 0.8036553738752934,
+      "dice_pancreas": 0.4989972550286981,
+      "dice_kidney": 0.8993720812282441,
+      "dice_liver": 0.9309659482117881,
+      "curvas_cons_dice_mean": 0.7571767750282855,
+      "hd95_mean": 22.713291894802364,
+      "hd95_median": 11.077871957923819,
+      "nsd_mean": 0.6395856058107807,
+      "crps_ml_mean": 26732.722281049893,
+      "ged_sq": 0.5824257337350481,
+      "ece": 0.5209127584736764,
+      "curvas_mr_ece": 0.5206311659919157,
+      "U_A_roc_auc": 0.7567571544993246,
+      "U_D_cross_amb_auc": 0.5972460269139314,
+      "U_D_voxel_roc_auc": 0.5626843232968876,
+      "U_D_voxel_pr_auc": 0.7736857252796047,
+      "U_A_cross_shift_auc": 0.5720198951830875,
+      "U_D_case_roc_auc": 0.8228395061728395,
+      "per_shift_ud_auc": {
+        "rician_noise": 0.5653083309661255,
+        "sinusoidal_bias": 0.533942697659465,
+        "anisotropic_z_blur": 0.5012756353452218,
+        "severe_contrast_noise": 0.5032471559642204,
+        "localized_artifact": 0.6214882181902416
+      },
+      "U_A_cal_ece": 0.06840500362899724,
+      "U_D_cal_ece": 0.019216727587171238,
+      "spearman_rho": 0.40290021124606196,
+      "abs_spearman_rho": 0.40290021124606196,
+      "gate4_verdict": "FAILED"
+    }
+  ],
+  "cls_conformal_ext": {
+    "method": "cls_conformal_ext_crc",
+    "repo": "binyutan/CLS",
+    "swin_ckpt": "checkpoints/curvas90_official_ext/fold_0/cls_swinunetr_ext/best_model.pth",
+    "n_cal": 9,
+    "n_test": 9,
+    "conformal_risk_control": {
+      "alpha_0.05": {
+        "calibrated_lambda": 0.01,
+        "test_mean_fnr": 0.036978702285254635,
+        "test_mean_fdr": 0.1983282233149724,
+        "test_mean_set_ratio": 1.208415612000303
+      },
+      "alpha_0.10": {
+        "calibrated_lambda": 0.01,
+        "test_mean_fnr": 0.036978702285254635,
+        "test_mean_fdr": 0.1983282233149724,
+        "test_mean_set_ratio": 1.208415612000303
+      }
+    }
+  },
+  "fold0_paired_tests": {
+    "cls_swinunetr_ext": {
+      "dice_mean": {
+        "delta_mean": -0.00014662409855370793,
+        "ci95_lo": -0.029293066411499542,
+        "ci95_hi": 0.020352183871633008,
+        "wilcoxon_p": 0.0736846923828125
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.002898851363277419,
+        "ci95_lo": -0.029102684614351816,
+        "ci95_hi": 0.0267678057900614,
+        "wilcoxon_p": 0.08142852783203125
+      },
+      "hd95_mean": {
+        "delta_mean": 1.1028576540298676,
+        "ci95_lo": -3.293657746471987,
+        "ci95_hi": 6.588676160418906,
+        "wilcoxon_p": 0.13372989286451814
+      },
+      "nsd_mean": {
+        "delta_mean": 0.012499473135741505,
+        "ci95_lo": -0.00825159085994861,
+        "ci95_hi": 0.029265079250189223,
+        "wilcoxon_p": 0.02081298828125
+      },
+      "crps_ml_mean": {
+        "delta_mean": -18.51116710273176,
+        "ci95_lo": -46.7358215605572,
+        "ci95_hi": -0.2622139694749448,
+        "wilcoxon_p": 0.0138702392578125
+      },
+      "ged_sq": {
+        "delta_mean": -0.011135389522989017,
+        "ci95_lo": -0.050486177999611304,
+        "ci95_hi": 0.04043137331857249,
+        "wilcoxon_p": 0.05385589599609375
+      }
+    },
+    "deep_ensemble_m3": {
+      "dice_mean": {
+        "delta_mean": 0.005245163579357072,
+        "ci95_lo": 0.0005569461243878379,
+        "ci95_hi": 0.010774419385251912,
+        "wilcoxon_p": 0.0897674560546875
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.005681383792655771,
+        "ci95_lo": 0.0006755781018409918,
+        "ci95_hi": 0.011367077846718964,
+        "wilcoxon_p": 0.03849029541015625
+      },
+      "hd95_mean": {
+        "delta_mean": -0.2875499705172295,
+        "ci95_lo": -3.188868731822023,
+        "ci95_hi": 3.005048012678493,
+        "wilcoxon_p": 0.5135707341909992
+      },
+      "nsd_mean": {
+        "delta_mean": 0.006040128505899443,
+        "ci95_lo": 0.00017009031272566152,
+        "ci95_hi": 0.012677394472489072,
+        "wilcoxon_p": 0.1083831787109375
+      },
+      "crps_ml_mean": {
+        "delta_mean": -3.465276725894038,
+        "ci95_lo": -18.132691685131466,
+        "ci95_hi": 6.988798573274304,
+        "wilcoxon_p": 0.7987060546875
+      },
+      "ged_sq": {
+        "delta_mean": -0.01417336806470951,
+        "ci95_lo": -0.027305312838636162,
+        "ci95_hi": -0.003122544756850794,
+        "wilcoxon_p": 0.030364990234375
+      }
+    },
+    "mc_dropout": {
+      "dice_mean": {
+        "delta_mean": 0.025900702123064157,
+        "ci95_lo": 0.011982001934563858,
+        "ci95_hi": 0.046749799680345684,
+        "wilcoxon_p": 1.52587890625e-05
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.02544973949578563,
+        "ci95_lo": 0.011086550318371998,
+        "ci95_hi": 0.04678173852986659,
+        "wilcoxon_p": 1.52587890625e-05
+      },
+      "hd95_mean": {
+        "delta_mean": -2.7760851925823737,
+        "ci95_lo": -5.304396251206634,
+        "ci95_hi": -0.7055635816918968,
+        "wilcoxon_p": 0.00043680902321148305
+      },
+      "nsd_mean": {
+        "delta_mean": 0.03380086633859575,
+        "ci95_lo": 0.021410269411788932,
+        "ci95_hi": 0.05092556511397144,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "crps_ml_mean": {
+        "delta_mean": -10.709350999375978,
+        "ci95_lo": -36.114061431843794,
+        "ci95_hi": 5.381563333425576,
+        "wilcoxon_p": 0.4171142578125
+      },
+      "ged_sq": {
+        "delta_mean": -0.057969300092594093,
+        "ci95_lo": -0.08946185147351206,
+        "ci95_hi": -0.03358860475155163,
+        "wilcoxon_p": 1.52587890625e-05
+      }
+    },
+    "evidential": {
+      "dice_mean": {
+        "delta_mean": 0.012622976233303052,
+        "ci95_lo": -0.0008105839694106986,
+        "ci95_hi": 0.03234613391557523,
+        "wilcoxon_p": 0.0987396240234375
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.015721219210157598,
+        "ci95_lo": 0.0014855942803141968,
+        "ci95_hi": 0.03611270570224839,
+        "wilcoxon_p": 0.02081298828125
+      },
+      "hd95_mean": {
+        "delta_mean": -0.8469739456630522,
+        "ci95_lo": -3.1089436884171535,
+        "ci95_hi": 1.37507515104231,
+        "wilcoxon_p": 0.09611509249765772
+      },
+      "nsd_mean": {
+        "delta_mean": 0.015509859350565095,
+        "ci95_lo": 0.003213941737268808,
+        "ci95_hi": 0.03133992279768716,
+        "wilcoxon_p": 0.02367401123046875
+      },
+      "crps_ml_mean": {
+        "delta_mean": -1137.0219895186228,
+        "ci95_lo": -1283.7406992906006,
+        "ci95_hi": -987.8165031981915,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "ged_sq": {
+        "delta_mean": -0.025635689567831074,
+        "ci95_lo": -0.054395332388114344,
+        "ci95_hi": -0.0023330285775041907,
+        "wilcoxon_p": 0.06653594970703125
+      }
+    },
+    "devis_ext": {
+      "dice_mean": {
+        "delta_mean": 0.061793408921520535,
+        "ci95_lo": 0.039842350542855585,
+        "ci95_hi": 0.08676598374873636,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.0630014050334382,
+        "ci95_lo": 0.04022762519881053,
+        "ci95_hi": 0.0888128630736479,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "hd95_mean": {
+        "delta_mean": -8.175989072755378,
+        "ci95_lo": -13.371302548175706,
+        "ci95_hi": -3.639258328878152,
+        "wilcoxon_p": 0.00032806396484375
+      },
+      "nsd_mean": {
+        "delta_mean": 0.09455851058711455,
+        "ci95_lo": 0.07213935372690046,
+        "ci95_hi": 0.11850425820763696,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "crps_ml_mean": {
+        "delta_mean": -265.302818247402,
+        "ci95_lo": -310.6772692575514,
+        "ci95_hi": -216.1530373396904,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "ged_sq": {
+        "delta_mean": -0.14871580126515496,
+        "ci95_lo": -0.1964495519696623,
+        "ci95_hi": -0.10469667051660898,
+        "wilcoxon_p": 7.62939453125e-06
+      }
+    },
+    "curvas_abnn_ext": {
+      "dice_mean": {
+        "delta_mean": 0.013865606788520292,
+        "ci95_lo": 0.004070226741423358,
+        "ci95_hi": 0.026649031470912823,
+        "wilcoxon_p": 0.0138702392578125
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.014493027260100204,
+        "ci95_lo": 0.00449973156632346,
+        "ci95_hi": 0.027237787141961085,
+        "wilcoxon_p": 0.00896453857421875
+      },
+      "hd95_mean": {
+        "delta_mean": -6.317279622494154,
+        "ci95_lo": -15.668601079718375,
+        "ci95_hi": -0.3837726274698175,
+        "wilcoxon_p": 0.03712953931065863
+      },
+      "nsd_mean": {
+        "delta_mean": 0.017302218441267427,
+        "ci95_lo": 0.007900953419239298,
+        "ci95_hi": 0.029628205612428557,
+        "wilcoxon_p": 0.00014495849609375
+      },
+      "crps_ml_mean": {
+        "delta_mean": -9.383535529566547,
+        "ci95_lo": -28.53969528597394,
+        "ci95_hi": 4.114267185134992,
+        "wilcoxon_p": 0.19638824462890625
+      },
+      "ged_sq": {
+        "delta_mean": -0.036802264257112347,
+        "ci95_lo": -0.06739764365555846,
+        "ci95_hi": -0.013919725942438102,
+        "wilcoxon_p": 0.0028076171875
+      }
+    },
+    "liver_ct_ood_ext": {
+      "dice_mean": {
+        "delta_mean": 0.013795719726707283,
+        "ci95_lo": 0.004286789307866226,
+        "ci95_hi": 0.026661836284020253,
+        "wilcoxon_p": 0.00400543212890625
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.014278342632927099,
+        "ci95_lo": 0.004444954699369455,
+        "ci95_hi": 0.027127237263322796,
+        "wilcoxon_p": 0.0055999755859375
+      },
+      "hd95_mean": {
+        "delta_mean": -6.378016042179425,
+        "ci95_lo": -15.902694579360821,
+        "ci95_hi": -0.3513098677204325,
+        "wilcoxon_p": 0.011285575373529618
+      },
+      "nsd_mean": {
+        "delta_mean": 0.017470537804354442,
+        "ci95_lo": 0.008044838411472586,
+        "ci95_hi": 0.030328988473390123,
+        "wilcoxon_p": 0.00032806396484375
+      },
+      "crps_ml_mean": {
+        "delta_mean": -7.8951683424749195,
+        "ci95_lo": -26.72244883568355,
+        "ci95_hi": 4.85174920094807,
+        "wilcoxon_p": 0.7660293579101562
+      },
+      "ged_sq": {
+        "delta_mean": -0.03754745541509396,
+        "ci95_lo": -0.06851992269632687,
+        "ci95_hi": -0.01538096509183119,
+        "wilcoxon_p": 0.00104522705078125
+      }
+    },
+    "segwithu_ext": {
+      "dice_mean": {
+        "delta_mean": 0.013795719726707283,
+        "ci95_lo": 0.004286789307866226,
+        "ci95_hi": 0.026661836284020253,
+        "wilcoxon_p": 0.00400543212890625
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.014278342632927099,
+        "ci95_lo": 0.004444954699369455,
+        "ci95_hi": 0.027127237263322796,
+        "wilcoxon_p": 0.0055999755859375
+      },
+      "hd95_mean": {
+        "delta_mean": -6.378016042179425,
+        "ci95_lo": -15.902694579360821,
+        "ci95_hi": -0.3513098677204325,
+        "wilcoxon_p": 0.011285575373529618
+      },
+      "nsd_mean": {
+        "delta_mean": 0.017470537804354442,
+        "ci95_lo": 0.008044838411472586,
+        "ci95_hi": 0.030328988473390123,
+        "wilcoxon_p": 0.00032806396484375
+      },
+      "crps_ml_mean": {
+        "delta_mean": -7.8951683424749195,
+        "ci95_lo": -26.72244883568355,
+        "ci95_hi": 4.85174920094807,
+        "wilcoxon_p": 0.7660293579101562
+      },
+      "ged_sq": {
+        "delta_mean": -0.03754745541509396,
+        "ci95_lo": -0.06851992269632687,
+        "ci95_hi": -0.01538096509183119,
+        "wilcoxon_p": 0.00104522705078125
+      }
+    },
+    "bspline_kan_ext": {
+      "dice_mean": {
+        "delta_mean": 0.01726672083588421,
+        "ci95_lo": 0.003908878564720457,
+        "ci95_hi": 0.034796034526251234,
+        "wilcoxon_p": 0.01203155517578125
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.018224527820203177,
+        "ci95_lo": 0.004614880038511133,
+        "ci95_hi": 0.03584728351405361,
+        "wilcoxon_p": 0.00896453857421875
+      },
+      "hd95_mean": {
+        "delta_mean": -7.915595822606857,
+        "ci95_lo": -19.989798095774706,
+        "ci95_hi": -0.576961543972576,
+        "wilcoxon_p": 0.004915108459088777
+      },
+      "nsd_mean": {
+        "delta_mean": 0.020712770266090214,
+        "ci95_lo": 0.008684155504858368,
+        "ci95_hi": 0.03546890712791478,
+        "wilcoxon_p": 0.00193023681640625
+      },
+      "crps_ml_mean": {
+        "delta_mean": -4.291418262004194,
+        "ci95_lo": -17.585426472891708,
+        "ci95_hi": 5.467040832433947,
+        "wilcoxon_p": 0.7660293579101562
+      },
+      "ged_sq": {
+        "delta_mean": -0.03962521113980747,
+        "ci95_lo": -0.0740588417542557,
+        "ci95_hi": -0.013021603698809283,
+        "wilcoxon_p": 0.0047454833984375
+      }
+    },
+    "style_aware_probunet_ext": {
+      "dice_mean": {
+        "delta_mean": 0.11119384116502129,
+        "ci95_lo": 0.05588481357043179,
+        "ci95_hi": 0.15602495098912,
+        "wilcoxon_p": 0.00193023681640625
+      },
+      "curvas_cons_dice_mean": {
+        "delta_mean": 0.11551037595468679,
+        "ci95_lo": 0.05755380639420846,
+        "ci95_hi": 0.16306213777701487,
+        "wilcoxon_p": 0.00193023681640625
+      },
+      "hd95_mean": {
+        "delta_mean": -10.650438597243063,
+        "ci95_lo": -18.640889646266473,
+        "ci95_hi": -2.5661756364395143,
+        "wilcoxon_p": 0.00157928466796875
+      },
+      "nsd_mean": {
+        "delta_mean": 0.236050477177291,
+        "ci95_lo": 0.17758051578957226,
+        "ci95_hi": 0.2806821396145517,
+        "wilcoxon_p": 2.288818359375e-05
+      },
+      "crps_ml_mean": {
+        "delta_mean": -26686.097022416463,
+        "ci95_lo": -29518.541829588827,
+        "ci95_hi": -23955.351445381737,
+        "wilcoxon_p": 7.62939453125e-06
+      },
+      "ged_sq": {
+        "delta_mean": -0.2680162617349382,
+        "ci95_lo": -0.34651699362111216,
+        "ci95_hi": -0.16484471552816704,
+        "wilcoxon_p": 0.00128936767578125
+      }
+    }
+  },
+  "ablations_fold0": [
+    {
+      "label": "Full DUAL-Seg v3 (32ch, Detach, Signed+Energy)",
+      "dice_mean": 0.8876389359879314,
+      "dice_pancreas": 0.819967290798587,
+      "dice_kidney": 0.8775022482080436,
+      "dice_liver": 0.9654472689571634,
+      "curvas_cons_dice_mean": 0.8726871509829723,
+      "hd95_mean": 12.062853297559295,
+      "nsd_mean": 0.8756360829880718,
+      "crps_ml_mean": 46.625258633429226,
+      "ged_sq": 0.31440947200011,
+      "ece": 0.001233184937085166,
+      "U_A_roc_auc": 0.8179565504898567,
+      "U_D_voxel_roc_auc": 0.8437750284609253,
+      "U_D_case_roc_auc": 0.9283950617283951,
+      "aniso_blur_ud_auc": 0.8181241296487118,
+      "sinusoidal_bias_ud_auc": 0.5875766955712273,
+      "U_A_cal_ece": 0.05875263788254385,
+      "U_D_cal_ece": 0.03112077859729207,
+      "spearman_rho": -0.06827705495010343,
+      "abs_spearman_rho": 0.06827705495010343,
+      "gate4_verdict": "PASSED"
+    },
+    {
+      "label": "A1: w/o Signed-App & Energy Residual (Frozen v3)",
+      "dice_mean": 0.8876389359879314,
+      "dice_pancreas": 0.819967290798587,
+      "dice_kidney": 0.8775022482080436,
+      "dice_liver": 0.9654472689571634,
+      "curvas_cons_dice_mean": 0.8726871509829723,
+      "hd95_mean": 12.062853297559295,
+      "nsd_mean": 0.8756360829880718,
+      "crps_ml_mean": 46.625258633429226,
+      "ged_sq": 0.31440947200011,
+      "ece": 0.001233184937085166,
+      "U_A_roc_auc": 0.8098821582636901,
+      "U_D_voxel_roc_auc": 0.7174448282039415,
+      "U_D_case_roc_auc": 0.9450617283950618,
+      "aniso_blur_ud_auc": 0.4568115024577581,
+      "sinusoidal_bias_ud_auc": 0.5051609244349625,
+      "U_A_cal_ece": 0.05805433292408027,
+      "U_D_cal_ece": 0.06727043728270167,
+      "spearman_rho": -0.06534564107199604,
+      "abs_spearman_rho": 0.06534564107199604,
+      "gate4_verdict": "PASSED"
+    },
+    {
+      "label": "A2: w/o Gradient Detachment (End-to-End 32ch)",
+      "dice_mean": 0.8901267840214648,
+      "dice_pancreas": 0.8304474945444844,
+      "dice_kidney": 0.8760440952163303,
+      "dice_liver": 0.9638887623035798,
+      "curvas_cons_dice_mean": 0.8747128335959928,
+      "hd95_mean": 12.031947758420607,
+      "nsd_mean": 0.8839715013668692,
+      "crps_ml_mean": 47.365403125670326,
+      "ged_sq": 0.3075625082834111,
+      "ece": 0.0011573734472957791,
+      "U_A_roc_auc": 0.82380359965254,
+      "U_D_voxel_roc_auc": 0.8894102955962438,
+      "U_D_case_roc_auc": 0.9333333333333333,
+      "aniso_blur_ud_auc": 0.9369790750641118,
+      "sinusoidal_bias_ud_auc": 0.5989400982471594,
+      "U_A_cal_ece": 0.05933711079474183,
+      "U_D_cal_ece": 0.0360634072489428,
+      "spearman_rho": -0.008599184325543456,
+      "abs_spearman_rho": 0.008599184325543456,
+      "gate4_verdict": "PASSED"
+    },
+    {
+      "label": "A3: v2.2 24ch Backbone (w/o Attn & DeepSup)",
+      "dice_mean": 0.8797326040396934,
+      "dice_pancreas": 0.8106858438623961,
+      "dice_kidney": 0.87073568209263,
+      "dice_liver": 0.9577762861640539,
+      "curvas_cons_dice_mean": 0.8654335105299804,
+      "hd95_mean": 11.50612567830962,
+      "nsd_mean": 0.8654667370754915,
+      "crps_ml_mean": 51.45898095186752,
+      "ged_sq": 0.3353392387036452,
+      "ece": 0.0013363445551410594,
+      "U_A_roc_auc": 0.8207038074288202,
+      "U_D_voxel_roc_auc": 0.8707738582791132,
+      "U_D_case_roc_auc": 0.9339506172839507,
+      "aniso_blur_ud_auc": 0.8655605706399818,
+      "sinusoidal_bias_ud_auc": 0.6702297549924614,
+      "U_A_cal_ece": 0.056140699946602146,
+      "U_D_cal_ece": 0.0167945585936192,
+      "spearman_rho": -0.019990387604958932,
+      "abs_spearman_rho": 0.019990387604958932,
+      "gate4_verdict": "PASSED"
+    }
+  ],
+  "outlier_audit": {
+    "worst_10_of_90": [
+      {
+        "case_id": "UKCHLL101",
+        "fold": 0,
+        "dice_mean": 0.4336161932329275,
+        "dice_raw_mean": 0.45024925166397733,
+        "P": 0.11482027295370782,
+        "K": 0.2312226797013926,
+        "L": 0.9548056270436822,
+        "hd95_mean": 72.57219120868119,
+        "crps_ml_mean": 90.90752500716604
+      },
+      {
+        "case_id": "UKCHLL112",
+        "fold": 2,
+        "dice_mean": 0.6761478930495928,
+        "dice_raw_mean": 0.6719283568763869,
+        "P": 0.5387374681897822,
+        "K": 0.8689073923634416,
+        "L": 0.6207988185955546,
+        "hd95_mean": 44.01683318044559,
+        "crps_ml_mean": 875.4298389819451
+      },
+      {
+        "case_id": "UKCHLL096",
+        "fold": 3,
+        "dice_mean": 0.7406320324830755,
+        "dice_raw_mean": 0.7516585960577108,
+        "P": 0.751389295111868,
+        "K": 0.5020635658644865,
+        "L": 0.9684432364728721,
+        "hd95_mean": 70.51211706364568,
+        "crps_ml_mean": 223.27020973124442
+      },
+      {
+        "case_id": "UKCHLL093",
+        "fold": 3,
+        "dice_mean": 0.7520637840292883,
+        "dice_raw_mean": 0.7558249210696998,
+        "P": 0.8945919462419177,
+        "K": 0.392530214191402,
+        "L": 0.9690691916545455,
+        "hd95_mean": 58.82457155539715,
+        "crps_ml_mean": 214.65296779498658
+      },
+      {
+        "case_id": "UKCHLL069",
+        "fold": 0,
+        "dice_mean": 0.7942926770197696,
+        "dice_raw_mean": 0.7900227248995276,
+        "P": 0.8952250513574823,
+        "K": 0.5141184247755772,
+        "L": 0.9735345549262495,
+        "hd95_mean": 33.35486361551312,
+        "crps_ml_mean": 54.72914117723172
+      },
+      {
+        "case_id": "UKCHLL081",
+        "fold": 3,
+        "dice_mean": 0.795055455426057,
+        "dice_raw_mean": 0.8567468491364122,
+        "P": 0.48155034324598434,
+        "K": 0.9364914552350433,
+        "L": 0.9671245677971438,
+        "hd95_mean": 19.911361867811166,
+        "crps_ml_mean": 16.32551055604011
+      },
+      {
+        "case_id": "UKCHLL005",
+        "fold": 0,
+        "dice_mean": 0.8051792118203182,
+        "dice_raw_mean": 0.8039619528919765,
+        "P": 0.7321985703537293,
+        "K": 0.7160892718229002,
+        "L": 0.9672497932843249,
+        "hd95_mean": 32.597666611280545,
+        "crps_ml_mean": 51.45148954878302
+      },
+      {
+        "case_id": "UKCHLL008",
+        "fold": 2,
+        "dice_mean": 0.8100812960144452,
+        "dice_raw_mean": 0.8807354575077376,
+        "P": 0.4890784541748859,
+        "K": 0.9589965986386403,
+        "L": 0.9821688352298096,
+        "hd95_mean": 41.25909691598608,
+        "crps_ml_mean": 3.54637039944884
+      },
+      {
+        "case_id": "UKCHLL048",
+        "fold": 0,
+        "dice_mean": 0.8356498533410538,
+        "dice_raw_mean": 0.8816111560254566,
+        "P": 0.5870829957980184,
+        "K": 0.949946059377614,
+        "L": 0.9699205048475287,
+        "hd95_mean": 31.680216674267086,
+        "crps_ml_mean": 9.309978165350099
+      },
+      {
+        "case_id": "UKCHLL052",
+        "fold": 2,
+        "dice_mean": 0.8357304336209354,
+        "dice_raw_mean": 0.911358813553406,
+        "P": 0.632559678038301,
+        "K": 0.9002019946966922,
+        "L": 0.9744296281278126,
+        "hd95_mean": 25.318255887663412,
+        "crps_ml_mean": 16.31553963872906
+      }
+    ],
+    "cases_dice_below_085": 11,
+    "cases_dice_above_090": 73,
+    "compact_audit_summary": [
+      "roi_dir",
+      "total_cases",
+      "subset_counts",
+      "total_size_gb",
+      "mean_size_mb",
+      "disagree_rate_fg_mean",
+      "organ_summary",
+      "clinical_outlier_candidates",
+      "stratified_folds",
+      "cases"
+    ]
+  }
+}

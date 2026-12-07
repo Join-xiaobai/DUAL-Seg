@@ -1,0 +1,34 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data, checkpoints, and large artifacts
+data/
+checkpoints/
+external/
+*.pth
+*.pt
+*.ckpt
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*.h5
+*.zip
+*.tar
+*.tar.gz
+
+# Logs and local secrets
+logs/
+*.log
+.env
+.env.*
