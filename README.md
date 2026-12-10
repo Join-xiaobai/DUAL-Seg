@@ -10,20 +10,20 @@
 
 **DUAL-Seg** is a single-forward-pass 3D multi-organ abdominal CT segmentation framework that explicitly separates two orthogonal sources of predictive uncertainty:
 
-- **Aleatoric Annotation Ambiguity ($U_A$)**: intrinsic inter-expert boundary disagreement supervised directly from multi-rater Shannon entropy across clean and domain-perturbed views.
-- **Epistemic Acquisition Domain Shift ($U_D$)**: scanner, noise, contrast, blur, and artifact shifts captured via a parameter-free 10-channel pre-InstanceNorm directional appearance descriptor (`AppearanceDescriptor3D`), clean-only stationary EMA feature deviations (`RunningFeatureStats`), and strictly positive-slope monotonic Mahalanobis-energy residual skips.
+- **Annotation Ambiguity ($U_A$)**: intrinsic inter-expert boundary disagreement supervised directly from multi-rater Shannon entropy across clean and domain-perturbed views.
+- **Domain-Shift Uncertainty ($U_D$)**: distributional acquisition-shift and covariate-shift risk (scanner noise, contrast drift, bias fields, axial blur, and localized artifacts) relative to the clean training manifold, captured via a parameter-free 10-channel pre-InstanceNorm directional appearance descriptor (`AppearanceDescriptor3D`), clean-only stationary EMA feature deviations (`RunningFeatureStats`), and strictly positive-slope monotonic Mahalanobis-energy residual skips.
 
-All uncertainty heads are isolated from the segmentation backbone via explicit stop-gradient barriers (`sg`) during Stage-1 convergence and refined under a frozen-backbone Stage-2 protocol (`2.49%` parameter overhead, zero Dice degradation), followed by independent patient-level Platt/temperature scaling into a four-quadrant clinical triage protocol (**Q1–Q4**).
+All uncertainty heads are isolated from the segmentation backbone via explicit stop-gradient barriers (`sg`) across the full 180-epoch training schedule (`2.49%` parameter overhead, zero Dice degradation; with an optional 30-epoch frozen-backbone Stage-2 retrofit for pre-certified external backbones), followed by independent patient-level Platt/temperature scaling into a four-quadrant clinical triage protocol (**Q1–Q4**).
 
 ## Key Results (90-Case Multi-Rater CURVAS Cohort, Leak-Free 2.0 mm Full-Volume Evaluation)
 
 | Evaluation Scope | Consensus Dice | CDice | NSD (2.0 mm) | HD95 (mm) | CRPS (mL) | GED² | Seg ECE | $U_A$ AUC | $U_D$ Vox / Case AUC | $\|\rho(U_A, U_D)\|$ | Gate 4 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **5-Fold Mean ± SD** | **0.9166 ± 0.0207** | **0.9316 ± 0.0353** | **0.9140 ± 0.0269** | 7.73 ± 4.16 | **35.08 ± 20.02** | **0.2405 ± 0.0525** | **0.0008 ± 0.0004** | **0.8921 ± 0.0421** | **0.8446 / 0.9448** | **0.0687 ± 0.0413** | **5/5 PASS** |
+| **5-Fold Mean ± SD** | **0.9166 ± 0.0207** | **0.9316 ± 0.0353** | **0.9140 ± 0.0269** | 7.73 ± 4.16 | **35.08 ± 20.02** | **0.2405 ± 0.0525** | **0.0008 ± 0.0004** | **0.8951 ± 0.0437** | **0.8827 / 0.9614** | **0.0581 ± 0.0305** | **5/5 PASS** |
 | **90-Case Pooled Median** | **0.9432** | **0.9655** | **0.9447** | **2.55** | **11.60** | **0.1755** | — | — | — | — | — |
 
 - **Model footprint & throughput**: `6.92 M` parameters (`0.17 M` / `2.49%` uncertainty heads), single deterministic forward pass (`11.2 s` per full 2.0 mm abdominal CT volume on a single RTX 2080 Ti).
-- **Double dissociation across four triage quadrants (5-fold)**: Q1 → Q2 raises inter-rater disagreement `12.2x` (`1.08% -> 13.13%`) at flat unseen-shift rate (`20.6% -> 20.3%`); Q1 → Q3 raises unseen-shift incidence `3.2x` (`20.6% -> 66.9%`) while keeping disagreement near floor (`1.52%`); Q4 isolates concurrent boundary and shift risk (`10.53%` disagreement, `76.9%` shift).
+- **Double dissociation across four triage quadrants (5-fold)**: Q1 → Q2 raises inter-rater disagreement `8.8x` (`1.33% -> 11.74%`) at flat unseen-shift rate (`16.8% -> 16.3%`); Q1 → Q3 raises unseen-shift incidence `4.1x` (`16.8% -> 68.7%`) while keeping disagreement near floor (`1.39%`); Q4 isolates concurrent boundary and shift risk (`11.84%` disagreement, `83.8%` shift).
 
 ## Repository Structure
 
@@ -53,10 +53,12 @@ All uncertainty heads are isolated from the segmentation backbone via explicit s
 │   │   └── evaluation.py                  # Dice, MR-Dice, CDice, HD95, NSD, analytical CRPS, GED^2, ECE, LCC
 │   ├── calibration/
 │   │   ├── gate4_evaluation.py            # Five unseen shifts, patient-split Platt scaling, Gate-4 triage audit
+│   │   ├── nested_patient_calibration_audit.py # Full 90-patient nested cross-fitting, Brier/NLL & cluster bootstrap CI
 │   │   └── eval_baselines_fullvol.py      # Unified full-volume + Gate-4 evaluator for comparison models
 │   ├── utils/
 │   │   ├── preprocess_compact_fullvol.py  # Leak-free HU>-500 body-mask crop, 2.0 mm resampling, uint8 bit-packing
 │   │   ├── sliding_window.py              # 3D Gaussian-weighted sliding-window inference
+│   │   ├── profile_inference.py           # CUDA-synchronized peak VRAM & latency profiler
 │   │   ├── data_audit.py                  # Cohort multi-rater agreement audit
 │   │   ├── audit_curvas_compact.py        # Preprocessed dataset integrity verifier
 │   │   └── verify_fullvol_pipeline.py     # Pipeline verification utility
@@ -106,7 +108,7 @@ bash scripts/run_5fold_dualseg_v3.sh
      --report_dir results/curvas90_dualseg_v3/fold_0
    ```
 
-2. **Stage 2 — Frozen-Backbone EMA Lock & Uncertainty Head Refinement**:
+2. **(Optional) Stage 2 — 30-Epoch Frozen-Backbone Plug-In Retrofit** (when attaching uncertainty heads to a pre-trained external backbone):
    ```bash
    PYTHONPATH=. python3 src/train_heads_stage2.py \
      --config configs/curvas90_dualseg_v3/fold_0.yaml \
@@ -119,7 +121,7 @@ bash scripts/run_5fold_dualseg_v3.sh
 3. **Full-Volume 2.0 mm Sliding-Window + Anatomical LCC Evaluation** (`--lcc_min_rel_ratio 0.05` default; `0.20` for sensitivity audit):
    ```bash
    PYTHONPATH=. python3 src/evaluate_fullvol.py \
-     --ckpt checkpoints/curvas90_dualseg_v3/fold_0/stage2_best_model.pth \
+     --ckpt checkpoints/curvas90_dualseg_v3/fold_0/best_model.pth \
      --config configs/curvas90_dualseg_v3/fold_0.yaml \
      --lcc_min_rel_ratio 0.05 \
      --out_json results/curvas90_dualseg_v3/fold_0/fullvol_eval_official_lcc.json
@@ -128,8 +130,8 @@ bash scripts/run_5fold_dualseg_v3.sh
 4. **Gate-4 Five Unseen Shifts, Independent Calibration & Four-Quadrant Triage Audit**:
    ```bash
    PYTHONPATH=. python3 src/calibration/gate4_evaluation.py \
-     --dual_ckpt checkpoints/curvas90_dualseg_v3/fold_0/stage2_best_model.pth \
-     --std_ckpt checkpoints/curvas90_dualseg_v3/fold_0/stage2_best_model.pth \
+     --dual_ckpt checkpoints/curvas90_dualseg_v3/fold_0/best_model.pth \
+     --std_ckpt checkpoints/curvas90_dualseg_v3/fold_0/best_model.pth \
      --config configs/curvas90_dualseg_v3/fold_0.yaml \
      --out_json results/curvas90_dualseg_v3/fold_0/gate4_v3_fullvol_audit.json \
      --fullvol
@@ -141,3 +143,17 @@ Controlled ablation configs are provided under `configs/curvas90_ablations/`:
 - `abl_no_signed_energy.yaml` (**A1**): without signed appearance deviations and Mahalanobis-energy residual skips
 - `abl_no_detach.yaml` (**A2**): end-to-end joint training without stop-gradient detachment
 - `abl_v22_backbone.yaml` (**A3**): compact 24-channel 3D residual U-Net without bottleneck self-attention and deep supervision
+
+### Synchronized GPU Memory & Latency Profiling
+
+```bash
+PYTHONPATH=. python3 src/utils/profile_inference.py \
+  --ckpt checkpoints/curvas90_dualseg_v3/fold_0/best_model.pth \
+  --config configs/curvas90_dualseg_v3/fold_0.yaml \
+  --sw_batch_size 2 --warmup_iters 3 --timed_iters 10 --num_volumes 3
+```
+
+### Verified Environment & Determinism
+
+- **Tested stack**: Python `3.12.3`, PyTorch `2.8.0+cu128` (CUDA `12.8`, cuDNN `91002`, AMP FP16), MONAI `1.6.1`, NumPy `2.3.2`, SciPy `1.18.1`, scikit-learn `1.9.1`, nibabel `5.5.0`.
+- **Random seeds**: `seed=42` for all 5-fold splits, DUAL-Seg v3 training, and single-seed baselines (`cudnn.deterministic=True`); `seed={42, 43, 44}` for Deep Ensemble ($M=3$); deterministic per-case unseen-shift generator seed `5000 + case_idx * 10 + shift_idx`.
